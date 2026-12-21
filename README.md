@@ -20,20 +20,10 @@ I work in BFSI portfolio analytics at Axis Bank, with an MBA in Finance. I am bu
 
 ## Projects
 
-**Web Scraping IMDb Top 250 movies using Python** ([View](https://github.com/sritu1510/web-scraping-IMDb-Top-rated-movies))
-- Scraped IMDb official site to get Top ranking movies on trend using requests, BeautifulSoup
-- Built the functions get_movie_page & get_movie_details to scrape movie name, url, rating, genre etc
-- Generated a CSV file with 250 Rows & 8 columns and this enabled to get all information in 1 page
-
 **Bookshop Data Analysis using Excel & Tableau** ([View](https://public.tableau.com/app/profile/ritu3822/viz/Assignment_16605854170750/Dashboard))
 - Loaded bookshop data into Excel and create new sheets using Pivot table & VLOOKUP for analysis
 - Import Excel workbook into Tableau Public & set up relationships between appropriate tables
 - Worked on 4 types of interactive graphs & created a dashboard with filters (dropdowns, sliders, etc.)
-
-**Exploratory Data Analysis and Visualization of Spotify** ([View](https://github.com/sritu1510/Exploratory-Data-Analysis-and-Visualization-of-Spotify))
-- Cleaned & analyzed Spotify Huge Dataset from Kaggle which has 10000+ rows and 12 columns
-- Visualized (Line Chart, Bar graph, Scatter plot, Pie chart and Histogram) done using Pandas, Seaborn Matplotlib and Plotly libraries.
-- Found Answers like Most popular songs, Popular artist, which song has highest duration_ms etc.
 
 ### Currently building
 
