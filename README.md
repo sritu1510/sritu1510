@@ -8,6 +8,7 @@ I work in BFSI portfolio analytics at Axis Bank, with an MBA in Finance. I am bu
 - 🎓 Previously pursued the Data Science Bootcamp at Jovian — Courses: Python Programming, Statistics, Data Analysis & Visualization, Machine Learning, SQL & Analytics. Highlights: 600+ hours of coursework, 10 coding assignments, 1 project (Web scraping).
 - 🎯 Looking for Data / MIS / Business Analyst roles in Delhi NCR, India
 - 📫 How to reach me: sritu1510@gmail.com
+- 💼 Connect with me on LinkedIn: [Ritu Singh](https://www.linkedin.com/in/ritu-singh-9b1626187)
 
 ## Skills
 
